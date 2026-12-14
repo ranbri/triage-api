@@ -22,3 +22,6 @@ npm start       # listens on PORT (default 8080)
 
 Set `WEBHOOK_SECRET` in the environment for anything beyond local
 testing. Dockerfile included for container deploys.
+
+Live demo: https://triage-api-lq8s.onrender.com/health
+(free tier, may take a few seconds to wake up)
