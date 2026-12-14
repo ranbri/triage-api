@@ -1,0 +1,4 @@
+{ "name": "triage-api", "private": true, "version": "1.0.0",
+  "description": "Support ticket triage API: HMAC-signed webhook intake, classification, SLA routing, metrics",
+  "scripts": { "start": "node src/server.js", "test": "node --test" },
+  "engines": { "node": ">=20" } }
